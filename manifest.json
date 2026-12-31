@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Vinyl",
+    "description": "Photorealistic 3D turntable room & overhead vinyl player with live synced background lyrics, Up Next album stack, auto day/night lighting & fullscreen cinema mode when you click Lyrics or Fullscreen.",
+    "preview": "preview.png",
+    "main": "dist/vinyl.js",
+    "readme": "README.md",
+    "tags": [
+      "lyrics",
+      "fullscreen",
+      "vinyl",
+      "visualizer",
+      "turntable",
+      "3d"
+    ]
+  }
+]
