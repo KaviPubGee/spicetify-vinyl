@@ -35,11 +35,3 @@ Or install manually:
    ```
 
 ---
-
-## How to Publish on Spicetify Marketplace So Everyone Can Install It in 1 Click
-1. Create a new **public GitHub repository** (e.g. `spicetify-vinyl`) and copy the contents of this **`spicetify/`** folder (`manifest.json`, `dist/vinyl.js`, `preview.png`, and `README.md`) to the **root** of that repository.
-2. Push to GitHub, then open your repo's **About → Settings (gear icon)** on GitHub and add the topic tag:
-   ```text
-   spicetify-extensions
-   ```
-3. That's it! Spicetify Marketplace automatically crawls public GitHub repos tagged with `spicetify-extensions` that contain a valid `manifest.json` — your extension will show up right inside everyone's **Spicetify Marketplace → Extensions** tab with a 1-click **Install** button!
